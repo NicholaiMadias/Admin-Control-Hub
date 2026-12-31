@@ -12,7 +12,7 @@ const experience = [
   ["Tandym Group", "Technical Support Engineer II", "Aug 2022 – Oct 2023"],
   ["Infosys · client: Google", "Technical Support Engineer II & IAM Support Engineer", "Feb 2021 – Apr 2022"],
   ["Allied Universal", "Network & Security Administrator", "Sep 2016 – Feb 2021"],
-  ["Nielsen Media Research", "Network Administrator & EVS Support Specialist", "Mar 2011 – Oct 2016"],
+  ["Nielsen Media Research", "Network Administrator & EVS Support Specialist", "Apr 2011 – Jun 2011"],
 ];
 
 export function ProfilePage() {
